@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python main.py)",
+      "Bash(pip list *)",
+      "Bash(python test_imports.py)",
+      "Bash(python -m py_compile ui_window.py)",
+      "Bash(python -m py_compile image_processor.py)",
+      "Bash(python -m py_compile main.py)",
+      "Bash(python 功能测试.py)"
+    ]
+  }
+}
